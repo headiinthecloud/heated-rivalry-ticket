@@ -27,7 +27,7 @@ main.wrap{display:grid;grid-template-columns:minmax(0,1.07fr) minmax(0,.93fr);ga
 .stage{margin:0;min-width:0}
 .mat{background:#eaf0f4;padding:28px;display:grid;place-items:center;border:1px solid #d4dfe5}
 .ticket-frame{position:relative;width:min(100%,326px)}
-canvas{display:block;width:100%;height:auto;aspect-ratio:1/2;background:#906c51;box-shadow:0 10px 24px #243d5033}
+canvas{display:block;width:100%;height:auto;aspect-ratio:1/2;background:#93a4a6;box-shadow:0 10px 24px #243d5033}
 .bleed-guide{position:absolute;inset:0;pointer-events:none}
 .bleed-guide svg{display:block;width:100%;height:100%}
 .guide-button{min-height:44px;padding:0 12px;border:1px solid var(--rule);background:#ffffff;color:var(--ink);font-size:13px}
@@ -264,11 +264,6 @@ function drawTicket(target) {
       (image.naturalWidth - width) / 2 + offsetX,
       (image.naturalHeight - height) / 2 + offsetY,
       width, height, ...frame);
-  } else {
-    ctx.globalAlpha = .18;
-    ctx.fillStyle = foreground.value;
-    ctx.fillRect(...frame);
-    ctx.globalAlpha = 1;
   }
   ctx.fillStyle = foreground.value;
   if (template === 'blue') renderBlue(ctx);
