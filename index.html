@@ -279,14 +279,19 @@ function render() {
 
 function renderBlue(ctx) {
   const line = makeDivider(ctx, 77, 817, 12);
-  text(ctx, 'Heated Rivalry (2025)', 90, 1326, 48, serif);
-  line(1359);
-  field(ctx, 'Hall', 95, 1413, 280, 29, 42);
-  field(ctx, 'Seat', 423, 1413, 248, 29, 42);
-  field(ctx, 'Price', 720, 1413, 105, 29, 42);
-  field(ctx, 'Date', 95, 1540, 280, 29, 42);
-  field(ctx, 'Time', 423, 1540, 352, 29, 42);
-  line(1622);
+  text(ctx, 'Heated Rivalry (2025)', 90, 1283, 48, serif);
+  text(ctx, '28 Nov 2025 · Toronto Premiere · 49 min', 95, 1328, 27, sans, 1);
+  line(1347);
+  field(ctx, 'Hall', 95, 1401, 280, 29, 42);
+  field(ctx, 'Seat', 423, 1401, 248, 29, 42);
+  field(ctx, 'Price', 720, 1401, 105, 29, 42);
+  field(ctx, 'Date', 95, 1528, 280, 29, 42);
+  field(ctx, 'Time', 423, 1528, 352, 29, 42);
+  line(1610);
+  ctx.save();
+  ctx.textAlign = 'center';
+  text(ctx, '© 2025 CRAVE ORIGINAL.', 447, 1660, 27, sans, 1);
+  ctx.restore();
 }
 
 function renderClassic(ctx) {
